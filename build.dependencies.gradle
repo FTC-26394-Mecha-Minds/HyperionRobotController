@@ -2,6 +2,7 @@ repositories {
     mavenCentral()
     maven { url 'https://repo.dairy.foundation/releases/'}
     google() // Needed for androidx
+    maven { url = 'https://maven.brott.dev/' } // FTC Dashboard
 }
 
 dependencies {
@@ -14,7 +15,9 @@ dependencies {
     implementation 'org.firstinspires.ftc:FtcCommon:12.0.0'
     implementation 'org.firstinspires.ftc:Vision:12.0.0'
     implementation 'androidx.appcompat:appcompat:1.2.0'
-
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.3'
+    // Sloth-compatible FTC Dashboard (Pedro tuning pulls in Sloth 0.3.2; the regular dashboard can't edit Sloth-loaded classes)
+    implementation 'com.acmerobotics.slothboard:dashboard:0.3.2+0.6.0'
+    implementation 'com.pedropathing.ivy:pedro:1.1.1'
 }
